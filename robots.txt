@@ -3,4 +3,5 @@ Disallow: /chita-monkey/materials.html
 Disallow: /chita-monkey/scripts.html
 Disallow: /chita-monkey/presentation.html
 Disallow: /chita-monkey/outreach.html
+Disallow: /chita-monkey/obyavleniya.html
 Sitemap: https://murzzsite.github.io/chita-monkey/sitemap.xml
