@@ -3,6 +3,8 @@
   const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/CSHTDVVEJ4';
 
   const YM_ID = 114249051;
+  // путь к политике считаем от script.js, чтобы ссылка работала и из /blog/
+  const PRIVACY_URL = new URL('privacy.html#cookie', document.currentScript.src).href;
 
   const loadMetrica = () => {
     if (!YM_ID || window.ym) return;
@@ -23,7 +25,7 @@
     bar.className = 'cookie';
     bar.setAttribute('role', 'dialog');
     bar.setAttribute('aria-label', 'Использование cookie');
-    bar.innerHTML = '<p>Мы используем cookie, чтобы сайт работал, и сервис статистики Яндекс Метрика, чтобы понимать, что улучшить. Подробнее в <a href="privacy.html#cookie">политике конфиденциальности</a>.</p>' +
+    bar.innerHTML = '<p>Мы используем cookie, чтобы сайт работал, и сервис статистики Яндекс Метрика, чтобы понимать, что улучшить. Подробнее в <a href="' + PRIVACY_URL + '">политике конфиденциальности</a>.</p>' +
       '<div class="cookie__actions"><button type="button" class="btn btn--primary" data-c="all">Принять</button>' +
       '<button type="button" class="btn btn--ghost" data-c="necessary">Только необходимые</button></div>';
     document.body.appendChild(bar);
